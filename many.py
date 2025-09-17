@@ -1,0 +1,5 @@
+print("Islombek")
+print(45+50)
+print("Anvar""lashara""\nAziz lashara")
+print("Anvar""lashara""\tAziz lashara")
+print("Aziz abduraximov lawok", end=" kim san")
